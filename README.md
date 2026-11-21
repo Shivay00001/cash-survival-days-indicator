@@ -1,5 +1,7 @@
 # Cash Survival Days Indicator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Cash on hand / average daily burn = survival days, with red/amber/green bands. The bands are this tool's own rule of thumb, not a financial standard. **Estimate only — verify with your CA / contract.**
 
 ## Run
